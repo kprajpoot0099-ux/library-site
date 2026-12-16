@@ -1,0 +1,23 @@
+:root{--navy:#172554;--blue:#2563eb;--bg:#f8fafc;--text:#334155;--ok:#16a34a;--warn:#f59e0b;--bad:#dc2626}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text)}
+h1,h2,h3{color:var(--navy);margin:0 0 12px}
+input,select,button{font:inherit;padding:8px 11px;border:1px solid #cbd5e1;border-radius:7px;background:#fff;color:var(--text)}
+button{background:var(--blue);border-color:var(--blue);color:#fff;cursor:pointer;transition:.2s}button:hover{filter:brightness(1.12)}
+.alt{background:#fff;color:var(--navy)}.del{background:var(--bad);border-color:var(--bad)}
+label{display:grid;gap:4px;margin-bottom:10px}.check{display:flex;gap:8px}
+#login{width:min(360px,92vw);margin:12vh auto;background:#fff;padding:28px;border-radius:14px;border-top:6px solid var(--navy);box-shadow:0 8px 30px #17255422}#login button{width:100%}
+#app{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh}
+nav{background:var(--navy);padding:16px;display:flex;flex-direction:column;gap:5px}
+nav button{background:none;border:0;text-align:left}nav .on{background:var(--blue)}
+header{display:flex;gap:10px;padding:14px 22px;background:#fff}header input{flex:1;min-width:0}main{padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:16px}.wide{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 10px #17255412;overflow-x:auto}.card b.big{display:block;font-size:30px;color:var(--navy)}
+.bar{display:grid;grid-template-columns:130px 1fr 30px;gap:8px;font-size:13px;margin:6px 0}.bar i{background:var(--blue);border-radius:4px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:8px;border-bottom:1px solid #e2e8f0}tr:hover td{background:#eff6ff}td button{padding:3px 9px;margin-right:4px}
+.Returned,.Active{color:var(--ok)}.Issued{color:#b45309}.Overdue,.Inactive{color:var(--bad)}
+.av{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#dbeafe;color:var(--navy);font-weight:700;margin-right:8px}
+dialog{border:0;border-radius:12px;padding:22px;width:min(720px,94vw)}dialog::backdrop{background:#17255488}
+#toast{position:fixed;right:16px;bottom:16px;z-index:9}#toast div{padding:11px 16px;border-radius:8px;color:#fff;background:var(--ok)}#toast .err{background:var(--bad)}
+@media(max-width:760px){#app{display:block}nav{flex-direction:row;overflow-x:auto;white-space:nowrap}header,main{padding:12px}}
+@media print{nav,header,.tools,#toast{display:none!important}#app{display:block}.card{box-shadow:none;overflow:visible}table{white-space:normal;font-size:11px}}

@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>College Library</title><link rel="stylesheet" href="style.css"></head><body>
+<form id="login"><h1>📚 College Library</h1><p>Librarian sign in</p>
+<label>Username<input name="username" required></label>
+<label>Password<input name="password" type="password" required></label>
+<label class="check"><input type="checkbox" onchange="this.form.password.type=this.checked?'text':'password'"> Show password</label>
+<button>Log in</button></form>
+<div id="app" hidden><nav></nav><div><header><input id="search" type="search" placeholder="Search students and books"><button id="bell"></button></header><main></main></div></div>
+<dialog></dialog><div id="toast" role="status"></div><script src="app.js"></script></body></html>
